@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Colombia SIN Hourly Electricity Demand Dataset",
+  "description": "Hourly real electricity demand (DemaReal) of Colombia's National Interconnected System (SIN) from XM S.A. E.S.P.",
+  "source": {
+    "provider": "XM S.A. E.S.P. - API SINERGOX",
+    "endpoint": "https://servapibi.xm.com.co/hourly",
+    "metric_id": "DemaReal",
+    "entity": "Sistema"
+  },
+  "temporal": {
+    "frequency": "1h",
+    "timezone": "America/Bogota",
+    "utc_offset": "-05:00",
+    "dst_observed": false,
+    "timestamp_semantics": "start_of_hour (API Hour 1..24 mapped to 00:00..23:00)"
+  },
+  "columns": [
+    {
+      "name": "datetime",
+      "dtype_parquet": "timestamp[ns]",
+      "format_csv": "YYYY-MM-DD HH:MM:SS",
+      "nullable": false,
+      "unique": true,
+      "monotonic_increasing": true,
+      "description": "Hourly timestamp in Colombia local time (America/Bogota, naive)."
+    },
+    {
+      "name": "demand_kwh",
+      "dtype_parquet": "float64",
+      "unit": "kWh",
+      "nullable": false,
+      "plausible_range_kwh": {
+        "min": 4000000.0,
+        "max": 15000000.0
+      },
+      "description": "Real hourly electricity demand of the SIN in kilowatt-hours (kWh)."
+    }
+  ],
+  "files": {
+    "consolidated_parquet": "data/demand_hourly.parquet",
+    "consolidated_csv": "data/demand_hourly.csv",
+    "yearly_parquet_pattern": "data/yearly/demand_{YYYY}.parquet",
+    "metadata": "metadata.json",
+    "checksums": "checksums.sha256"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "dataset": "Colombia SIN Hourly Electricity Demand",
+  "variable": "DemaReal",
+  "entity": "Sistema",
+  "source": "XM S.A. E.S.P. - API SINERGOX",
+  "api_url": "https://servapibi.xm.com.co/hourly",
+  "resolution": "1h",
+  "timezone": "America/Bogota (naive, UTC-5, no DST)",
+  "unit": "kWh",
+  "start_date": "2020-01-01 00:00:00",
+  "end_date": "2026-12-14 23:00:00",
+  "n_records": 60960,
+  "n_days": 2540,
+  "n_nulls": 0,
+  "n_incomplete_days": 0,
+  "n_out_of_range": 48,
+  "n_missing_hours": 0,
+  "detected_gaps": [],
+  "yearly_counts": {
+    "2020": 8784,
+    "2021": 8760,
+    "2022": 8760,
+    "2023": 8760,
+    "2024": 8784,
+    "2025": 8760,
+    "2026": 8352
+  },
+  "demand_stats": {
+    "mean_kwh": 8981419.48,
+    "std_kwh": 1305819.47,
+    "min_kwh": 1659866.56,
+    "max_kwh": 12644217.56,
+    "median_kwh": 9009962.46
+  },
+  "last_run": {
+    "timestamp_utc": "2026-12-17T20:28:50.355871+00:00",
+    "timestamp_bogota": "2026-12-17T15:28:50.355871-05:00",
+    "source_seed": "../data/raw/demand.parquet",
+    "queried_days": 381,
+    "succeeded_days": 379,
+    "mid_series_empty_days": [],
+    "trailing_unpublished_days": [
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "failed_days": [],
+    "data_changed": true
+  },
+  "files": {
+    "consolidated_parquet": "data/demand_hourly.parquet",
+    "consolidated_csv": "data/demand_hourly.csv",
+    "yearly_dir": "data/yearly",
+    "checksums": "checksums.sha256",
+    "schema": "schema.json"
+  }
+}
