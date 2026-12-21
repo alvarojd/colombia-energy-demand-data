@@ -8,9 +8,9 @@
   "timezone": "America/Bogota (naive, UTC-5, no DST)",
   "unit": "kWh",
   "start_date": "2020-01-01 00:00:00",
-  "end_date": "2026-12-14 23:00:00",
-  "n_records": 60960,
-  "n_days": 2540,
+  "end_date": "2026-12-18 23:00:00",
+  "n_records": 61056,
+  "n_days": 2544,
   "n_nulls": 0,
   "n_incomplete_days": 0,
   "n_out_of_range": 48,
@@ -23,25 +23,25 @@
     "2023": 8760,
     "2024": 8784,
     "2025": 8760,
-    "2026": 8352
+    "2026": 8448
   },
   "demand_stats": {
-    "mean_kwh": 8981419.48,
-    "std_kwh": 1305819.47,
-    "min_kwh": 1659866.56,
+    "mean_kwh": 8983882.15,
+    "std_kwh": 1306024.16,
+    "min_kwh": 1922829.48,
     "max_kwh": 12644217.56,
-    "median_kwh": 9009962.46
+    "median_kwh": 9011858.0
   },
   "last_run": {
-    "timestamp_utc": "2026-12-17T20:28:50.355871+00:00",
-    "timestamp_bogota": "2026-12-17T15:28:50.355871-05:00",
-    "source_seed": "../data/raw/demand.parquet",
-    "queried_days": 381,
-    "succeeded_days": 379,
+    "timestamp_utc": "2026-12-21T20:02:46.674165+00:00",
+    "timestamp_bogota": "2026-12-21T15:02:46.674165-05:00",
+    "source_seed": "/home/runner/work/colombia-energy-demand-data/colombia-energy-demand-data/data/demand_hourly.parquet",
+    "queried_days": 37,
+    "succeeded_days": 35,
     "mid_series_empty_days": [],
     "trailing_unpublished_days": [
-      "2026-12-15",
-      "2026-12-16"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "failed_days": [],
     "data_changed": true
